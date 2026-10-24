@@ -54,6 +54,10 @@ from textforge.planilha.pasta import (TIPO_DATA, TIPO_FORMULA, TIPO_NUMERO,
 def montar_pasta(caminho, *, com_grafico=False, macros=False):
     """Uma planilha pequena com um caso de cada tipo de celula."""
     livro = openpyxl.Workbook()
+    # O openpyxl grava fullCalcOnLoad="1" por padrao. Sem desligar aqui, o
+    # gravador nunca precisa acrescentar o flag e o teste de recalculo nao
+    # exercita esse caminho.
+    livro.calculation.fullCalcOnLoad = False
     aba = livro.active
     aba.title = "Vendas"
     aba["A1"], aba["B1"], aba["C1"] = "Produto", "Valor", "Entrega"
