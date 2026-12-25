@@ -1,5 +1,7 @@
 # TextForge
 
+**Página da ferramenta:** https://biazin.com.br/ferramentas/textforge/
+
 Editor de arquivos técnicos para Windows: `.txt` `.log` `.dat` `.csv` `.ini`
 `.json` `.xml` `.yaml` `.py` `.php` `.js` `.ts` `.html` `.css` `.sql` `.md`
 `.bat` `.ps1` `.sh` `.xlsx` e o resto do que aparece no dia a dia.
